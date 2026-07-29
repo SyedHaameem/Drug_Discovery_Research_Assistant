@@ -21,7 +21,7 @@ PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX_NAME")
 
 # ── page config ───────────────────────────────────────────
 st.set_page_config(
-    page_title="PharmAI - Intelligent Drug Discovery Research Assistant ",
+    page_title="Intelligent Research  Assistant Using RAG + LLM",
     page_icon="🧬",
     layout="wide"
 )
